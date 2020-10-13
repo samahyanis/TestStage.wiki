@@ -1,3 +1,5 @@
+![Documentation](https://github.com/samahyanis/TestStage/blob/main/doc.png)
+
 ## Documentation enduser fotonower.com
 
 
