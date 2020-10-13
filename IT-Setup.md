@@ -1,4 +1,6 @@
-![it_setup](https://github.com/samahyanis/TestStage/blob/main/it_setup.png)## Setup
+![it_setup](https://github.com/samahyanis/TestStage/blob/main/it_setup.png)
+
+## Setup
 
 Afin d'installer les nouvelles dépendances de fotonower veillez suivre les étapes suivantes : 
 
