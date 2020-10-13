@@ -1,0 +1,1 @@
+[Welcome](https://github.com/fotonower/Fotonower/wiki/Bienvenue-aux-nouveaux-arrivants-(proc%C3%A9dure))
